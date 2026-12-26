@@ -1,6 +1,6 @@
 # CW Terminal
 
-Terminal CW pour radioamateurs, sous Windows : **décodage du Morse en temps réel** sur cinq signaux à la fois, envoi de la CW
+Terminal CW pour radioamateurs, sous Windows, Linux et Mac : **décodage du Morse en temps réel** sur cinq signaux à la fois, envoi de la CW
 par le manipulateur du poste, commande du poste, macros, contest, SPLIT et SCAN, journal des QSO et carte des contacts
 (Tracker F4LPS).
 
@@ -10,14 +10,33 @@ Développé par **F4LPS** (developpement@lesf4.fr) — *Ham Spirit*.
 
 ## Installation
 
+### Windows
+
 1. Va sur la page [**Releases**](../../releases/latest) et télécharge `CW_Terminal_Setup_X.Y.Z.exe`.
 2. Ferme CW Terminal s'il est ouvert, puis lance l'installateur (Windows 10 ou 11, 64 bits). Il remplace la version 1.9 au
    même endroit et reprend tes réglages.
 3. Le programme n'est pas signé : si Windows affiche « Windows a protégé votre ordinateur », clique sur *Informations
    complémentaires*, puis *Exécuter quand même*.
 
-**Linux et Mac** : pas encore de version 2. La [version 1.9.19](../../releases/tag/v1.9.19) reste disponible (Mac en essai),
-avec son [guide de mise en route](MISE_EN_ROUTE.md).
+### Linux (en essai)
+
+Pour Ubuntu 22.04, Debian 12 ou plus récent, 64 bits : télécharge `cw-terminal_X.Y.Z_amd64.deb`, puis ferme et rouvre ta
+session après ces deux commandes, pour avoir accès aux ports série :
+
+```bash
+sudo apt install ./cw-terminal_X.Y.Z_amd64.deb
+sudo usermod -aG dialout $USER
+```
+
+Pour les autres distributions : `CW_Terminal-X.Y.Z-x86_64.AppImage`, à rendre exécutable.
+
+### Mac (en essai)
+
+macOS 11 ou plus récent : télécharge le `.dmg` `mac-arm64` (Apple Silicon) ou `mac-x86_64` (Intel) et glisse CW Terminal dans
+Applications. Le programme n'est pas signé par Apple : si macOS refuse de l'ouvrir, clic droit puis Ouvrir, ou *Réglages
+Système → Confidentialité et sécurité*. Accepte l'accès au micro : c'est l'entrée son du poste.
+
+Les versions Linux et Mac n'ont pas encore été essayées avec une vraie radio. OmniRig et la dictée n'existent que sous Windows.
 
 ## Mise en route
 
