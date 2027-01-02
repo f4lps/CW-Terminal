@@ -32,7 +32,7 @@ Pour les autres distributions : `CW_Terminal-X.Y.Z-x86_64.AppImage`, à rendre e
 
 ### Mac (en essai)
 
-macOS 11 ou plus récent : télécharge le `.dmg` `mac-arm64` (Apple Silicon) ou `mac-x86_64` (Intel) et glisse CW Terminal dans
+macOS 11 ou plus récent (dernière version Mac : [**2.0.2**](https://github.com/F4LPS/CW-Terminal/releases/tag/v2.0.2)) : télécharge le `.dmg` `mac-arm64` (Apple Silicon) ou `mac-x86_64` (Intel) et glisse CW Terminal dans
 Applications. Le programme n'est pas signé par Apple : si macOS refuse de l'ouvrir, clic droit puis Ouvrir, ou *Réglages
 Système → Confidentialité et sécurité*. Accepte l'accès au micro : c'est l'entrée son du poste.
 
